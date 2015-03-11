@@ -4,3 +4,7 @@
 
   * Erster Eintrag
   * Noch ein Eintrag.
+
+## Version 0.9.8
+
+  * FooBar
