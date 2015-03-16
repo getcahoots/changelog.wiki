@@ -10,7 +10,7 @@
 
 ### Website
 
-  * Layout / Design: Wir haben die Website vollständig neu entworfen. Neben dem neuen Design findest du nun auch weitere Informationen zu den Zielen des Projektes und erfÃ¤hrst, wer hinter Cahoots _steckt_.
+  * Layout / Design: Wir haben die Website vollständig neu entworfen. Neben dem neuen Design findest du nun auch weitere Informationen zu den Zielen des Projektes und erfährst, wer hinter Cahoots _steckt_.
   * Integration der Extension: Noch nicht sicher, ob Du Cahoots installieren möchtest? Kein Problem. Im Rahmen unserer Website kannst Du sie direkt ausprobieren.
 
 ### Forum / Submission Plattform
